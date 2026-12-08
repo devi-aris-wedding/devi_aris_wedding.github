@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" fill="none">
+  <defs>
+    <radialGradient id="rose1" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f7d6d0"/>
+      <stop offset="55%" stop-color="#dfa098"/>
+      <stop offset="100%" stop-color="#b56c65"/>
+    </radialGradient>
+    <radialGradient id="rose2" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fbe7dc"/>
+      <stop offset="60%" stop-color="#e5b89b"/>
+      <stop offset="100%" stop-color="#c48a69"/>
+    </radialGradient>
+    <radialGradient id="creamFlower" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#fffaf3"/>
+      <stop offset="70%" stop-color="#edd9be"/>
+      <stop offset="100%" stop-color="#cfa978"/>
+    </radialGradient>
+    <linearGradient id="leafSage" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8fa382"/>
+      <stop offset="100%" stop-color="#56694c"/>
+    </linearGradient>
+    <linearGradient id="leafOlive" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e7f5e"/>
+      <stop offset="100%" stop-color="#9cb08c"/>
+    </linearGradient>
+    <linearGradient id="goldStem" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e6c384"/>
+      <stop offset="100%" stop-color="#9c7338"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Delicate gold botanical branches -->
+  <path d="M12 290 C22 210, 58 135, 130 78 C178 40, 235 20, 298 14" stroke="url(#goldStem)" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <path d="M18 235 C42 180, 92 145, 165 132" stroke="url(#goldStem)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+  <path d="M135 18 C142 68, 128 118, 102 162" stroke="url(#goldStem)" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Eucalyptus & Sage Leaves -->
+  <g opacity="0.92">
+    <path d="M24 265 C6 242, 10 212, 34 202 C46 226, 40 250, 24 265 Z" fill="url(#leafSage)"/>
+    <path d="M24 265 L32 212" stroke="#dce5d4" stroke-width="0.9" opacity="0.6"/>
+
+    <path d="M44 218 C20 198, 22 165, 48 152 C62 178, 58 202, 44 218 Z" fill="url(#leafOlive)"/>
+    <path d="M44 218 L48 162" stroke="#dce5d4" stroke-width="0.9" opacity="0.6"/>
+
+    <path d="M188 38 C208 16, 242 16, 256 38 C232 54, 206 50, 188 38 Z" fill="url(#leafSage)"/>
+    <path d="M188 38 L244 37" stroke="#dce5d4" stroke-width="0.9" opacity="0.6"/>
+
+    <path d="M236 24 C258 6, 288 10, 300 30 C276 44, 252 38, 236 24 Z" fill="url(#leafOlive)"/>
+    <path d="M135 112 C158 96, 192 104, 202 128 C176 138, 150 130, 135 112 Z" fill="url(#leafSage)"/>
+    <path d="M104 148 C118 172, 112 204, 88 216 C78 190, 86 164, 104 148 Z" fill="url(#leafOlive)"/>
+    <path d="M158 66 C168 42, 196 32, 216 46 C198 66, 176 72, 158 66 Z" fill="url(#leafOlive)"/>
+    <path d="M62 152 C42 132, 46 100, 70 88 C82 112, 76 136, 62 152 Z" fill="url(#leafSage)"/>
+  </g>
+
+  <!-- Gold Berries / Buds -->
+  <g fill="url(#goldStem)">
+    <circle cx="272" cy="48" r="4"/>
+    <circle cx="284" cy="36" r="3"/>
+    <circle cx="260" cy="58" r="2.8"/>
+    <circle cx="48" cy="282" r="3.8"/>
+    <circle cx="62" cy="270" r="2.8"/>
+    <circle cx="174" cy="144" r="3.2"/>
+    <circle cx="186" cy="134" r="2.5"/>
+  </g>
+
+  <!-- Main Peony / Rose Bloom (Top Left Cluster) -->
+  <g transform="translate(86, 84)">
+    <!-- Outer petals -->
+    <ellipse cx="0" cy="-26" rx="22" ry="18" fill="url(#rose1)"/>
+    <ellipse cx="25" cy="-10" rx="20" ry="22" transform="rotate(35 25 -10)" fill="url(#rose1)"/>
+    <ellipse cx="18" cy="22" rx="22" ry="19" transform="rotate(75 18 22)" fill="url(#rose1)"/>
+    <ellipse cx="-16" cy="23" rx="22" ry="19" transform="rotate(-35 -16 23)" fill="url(#rose1)"/>
+    <ellipse cx="-26" cy="-8" rx="20" ry="22" transform="rotate(-70 -26 -8)" fill="url(#rose1)"/>
+    <!-- Mid petals -->
+    <path d="M-20 -6 C-22 -24, 22 -24, 20 -6 C24 12, -24 12, -20 -6 Z" fill="#eab3ab"/>
+    <path d="M-15 4 C-18 -12, 18 -12, 15 4 C16 18, -16 18, -15 4 Z" fill="#f5cdc6"/>
+    <!-- Inner spiral -->
+    <path d="M-9 -2 C-9 -11, 9 -11, 9 -2 C9 7, -7 8, -7 0 C-7 -6, 5 -6, 5 0" stroke="#a85c55" stroke-width="1.6" fill="#fbe2dd"/>
+  </g>
+
+  <!-- Secondary Champagne Rose (Right) -->
+  <g transform="translate(154, 48) scale(0.76)">
+    <circle cx="0" cy="-18" r="16" fill="url(#rose2)"/>
+    <circle cx="17" cy="-5" r="16" fill="url(#rose2)"/>
+    <circle cx="11" cy="15" r="16" fill="url(#rose2)"/>
+    <circle cx="-12" cy="15" r="16" fill="url(#rose2)"/>
+    <circle cx="-17" cy="-5" r="16" fill="url(#rose2)"/>
+    <circle cx="0" cy="0" r="13" fill="#f7decb"/>
+    <path d="M-7 -1 C-7 -8, 7 -8, 7 -1 C7 6, -5 6, -5 0" stroke="#b37856" stroke-width="1.6" fill="none"/>
+  </g>
+
+  <!-- Secondary Champagne Rose (Bottom) -->
+  <g transform="translate(46, 156) scale(0.74)">
+    <circle cx="0" cy="-18" r="16" fill="url(#rose2)"/>
+    <circle cx="17" cy="-5" r="16" fill="url(#rose2)"/>
+    <circle cx="11" cy="15" r="16" fill="url(#rose2)"/>
+    <circle cx="-12" cy="15" r="16" fill="url(#rose2)"/>
+    <circle cx="-17" cy="-5" r="16" fill="url(#rose2)"/>
+    <circle cx="0" cy="0" r="13" fill="#f7decb"/>
+    <path d="M-7 -1 C-7 -8, 7 -8, 7 -1 C7 6, -5 6, -5 0" stroke="#b37856" stroke-width="1.6" fill="none"/>
+  </g>
+
+  <!-- Small Cream Blossom Accent -->
+  <g transform="translate(128, 128) scale(0.58)">
+    <ellipse cx="0" cy="-16" rx="10" ry="15" fill="url(#creamFlower)"/>
+    <ellipse cx="15" cy="-5" rx="10" ry="15" transform="rotate(72 15 -5)" fill="url(#creamFlower)"/>
+    <ellipse cx="9" cy="13" rx="10" ry="15" transform="rotate(144 9 13)" fill="url(#creamFlower)"/>
+    <ellipse cx="-9" cy="13" rx="10" ry="15" transform="rotate(216 -9 13)" fill="url(#creamFlower)"/>
+    <ellipse cx="-15" cy="-5" rx="10" ry="15" transform="rotate(288 -15 -5)" fill="url(#creamFlower)"/>
+    <circle cx="0" cy="0" r="6" fill="#d4a65a"/>
+    <circle cx="-2" cy="-2" r="1.3" fill="#7c5823"/>
+    <circle cx="2" cy="-1" r="1.3" fill="#7c5823"/>
+    <circle cx="0" cy="2.5" r="1.3" fill="#7c5823"/>
+  </g>
+
+  <!-- Tiny Blossom Bud -->
+  <g transform="translate(88, 34) scale(0.45)">
+    <ellipse cx="0" cy="-15" rx="9" ry="14" fill="url(#creamFlower)"/>
+    <ellipse cx="14" cy="-4" rx="9" ry="14" transform="rotate(72 14 -4)" fill="url(#creamFlower)"/>
+    <ellipse cx="9" cy="12" rx="9" ry="14" transform="rotate(144 9 12)" fill="url(#creamFlower)"/>
+    <ellipse cx="-9" cy="12" rx="9" ry="14" transform="rotate(216 -9 12)" fill="url(#creamFlower)"/>
+    <ellipse cx="-14" cy="-4" rx="9" ry="14" transform="rotate(288 -14 -4)" fill="url(#creamFlower)"/>
+    <circle cx="0" cy="0" r="5" fill="#d4a65a"/>
+  </g>
+</svg>

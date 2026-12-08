@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 72" fill="none">
+  <defs>
+    <linearGradient id="divGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88b4a" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#b88b4a" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#e4be7b" stop-opacity="1"/>
+      <stop offset="65%" stop-color="#b88b4a" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#b88b4a" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="divRose" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fbe2dd"/>
+      <stop offset="65%" stop-color="#dfa098"/>
+      <stop offset="100%" stop-color="#b56c65"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Ornamental lines -->
+  <path d="M18 36 H134" stroke="url(#divGold)" stroke-width="1.3"/>
+  <path d="M226 36 H342" stroke="url(#divGold)" stroke-width="1.3"/>
+  <path d="M88 36 C104 26, 120 26, 134 36 C120 46, 104 46, 88 36 Z" stroke="#b88b4a" stroke-width="1" opacity="0.65"/>
+  <path d="M272 36 C256 26, 240 26, 226 36 C240 46, 256 46, 272 36 Z" stroke="#b88b4a" stroke-width="1" opacity="0.65"/>
+
+  <!-- Side leaves -->
+  <path d="M156 36 C144 24, 128 24, 120 34 C132 42, 146 42, 156 36 Z" fill="#7f9472"/>
+  <path d="M160 38 C148 48, 134 50, 126 42 C138 35, 150 35, 160 38 Z" fill="#9cb08c"/>
+  <path d="M204 36 C216 24, 232 24, 240 34 C228 42, 214 42, 204 36 Z" fill="#7f9472"/>
+  <path d="M200 38 C212 48, 226 50, 234 42 C222 35, 210 35, 200 38 Z" fill="#9cb08c"/>
+
+  <!-- Side small blossoms -->
+  <g transform="translate(154, 36) scale(0.55)">
+    <circle cx="0" cy="-11" r="9" fill="#f6e3cc"/>
+    <circle cx="10" cy="-3" r="9" fill="#f6e3cc"/>
+    <circle cx="6" cy="9" r="9" fill="#f6e3cc"/>
+    <circle cx="-6" cy="9" r="9" fill="#f6e3cc"/>
+    <circle cx="-10" cy="-3" r="9" fill="#f6e3cc"/>
+    <circle cx="0" cy="0" r="5" fill="#cfa052"/>
+  </g>
+  <g transform="translate(206, 36) scale(0.55)">
+    <circle cx="0" cy="-11" r="9" fill="#f6e3cc"/>
+    <circle cx="10" cy="-3" r="9" fill="#f6e3cc"/>
+    <circle cx="6" cy="9" r="9" fill="#f6e3cc"/>
+    <circle cx="-6" cy="9" r="9" fill="#f6e3cc"/>
+    <circle cx="-10" cy="-3" r="9" fill="#f6e3cc"/>
+    <circle cx="0" cy="0" r="5" fill="#cfa052"/>
+  </g>
+
+  <!-- Center Rose -->
+  <g transform="translate(180, 36)">
+    <circle cx="0" cy="-11" r="11" fill="url(#divRose)"/>
+    <circle cx="11" cy="-3" r="11" fill="url(#divRose)"/>
+    <circle cx="7" cy="9" r="11" fill="url(#divRose)"/>
+    <circle cx="-7" cy="9" r="11" fill="url(#divRose)"/>
+    <circle cx="-11" cy="-3" r="11" fill="url(#divRose)"/>
+    <circle cx="0" cy="0" r="8.5" fill="#f6cfc8"/>
+    <path d="M-4.5 -0.5 C-4.5 -5.5, 4.5 -5.5, 4.5 -0.5 C4.5 4, -3.5 4, -3.5 0" stroke="#a85c55" stroke-width="1.3" fill="none"/>
+  </g>
+</svg>
